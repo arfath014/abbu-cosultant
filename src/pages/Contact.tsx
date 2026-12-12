@@ -11,7 +11,7 @@ export function Contact() {
     <>
       <SeoHead
         title="Contact Us | Abbu Rexine Work And Auto Consultant, Jagtial"
-        description="Contact Abbu Rexine Work And Auto Consultant at H. No. 1-1-182, Opp. Balaji Theater, Yawar Road, Jagtial, Telangana 505327. Call +91 98667 72118 or send a WhatsApp enquiry."
+        description="Contact Abbu Rexine Work And Auto Consultant at H. No. 1-1-182, Opp. Balaji Theater, Yawar Road, Jagtial, Telangana 505327. Call +91 9177586737 or send a WhatsApp enquiry."
         path="/contact"
       />
 

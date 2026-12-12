@@ -9,9 +9,9 @@ export const BUSINESS = {
   shortName: 'Abbu Auto Consultant',
   monogram: 'AR',
   tagline: 'Two-Wheeler Sales, Purchase, Auto Consulting & Rexine Craft in Jagtial',
-  phoneDisplay: '+91 98667 72118',
-  phoneHref: 'tel:+919866772118',
-  whatsappNumber: '919866772118',
+  phoneDisplay: '+91 9177586737',
+  phoneHref: 'tel:+919177586737',
+  whatsappNumber: '919177586737',
   address: {
     street: 'Yawar Road, Balaji Nagar / Puranipet',
     houseNo: 'H. No. 1-1-182',

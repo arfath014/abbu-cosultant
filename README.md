@@ -6,7 +6,7 @@ Multi-page React + TypeScript + Tailwind CSS web application for **Abbu Rexine W
 
 - **Business Name:** Abbu Rexine Work And Auto Consultant (`Abbu Auto Consultant`)
 - **Address:** Yawar Road, Balaji Nagar / Puranipet, H. No. 1-1-182, Opp. Balaji Theater, Jagtial, Telangana – 505327, India
-- **Phone / WhatsApp:** `+91 98667 72118`
+- **Phone / WhatsApp:** `+91 9177586737`
 - **Hours:** Monday – Saturday: `9:00 AM – 8:30 PM` | Sunday: `Closed`
 - **Google Rating:** `4.4/5` (`5 reviews`)
 

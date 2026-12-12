@@ -151,7 +151,7 @@ export const VEHICLE_SHOWCASE_SLOTS: VehicleShowcaseSlot[] = [
     editableFields: [
       { label: 'Model / Variant', placeholder: 'Add actual vehicle name here' },
       { label: 'Inspection Notes', placeholder: 'Add verified inspection note' },
-      { label: 'Contact', placeholder: '+91 98667 72118' },
+      { label: 'Contact', placeholder: '+91 9177586737' },
     ],
     whatsappPrompt:
       'Hello Abbu Auto Consultant, I would like to check available two-wheelers at your shop.',
