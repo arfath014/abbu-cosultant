@@ -6,11 +6,11 @@ import scooterProfile from '../assets/scooter-profile.jpg';
 import rexineDetailBench from '../assets/rexine-detail-bench.jpg';
 import motorcycleRearSeat from '../assets/motorcycle-rear-seat.jpg';
 import upholsteryTexture from '../assets/upholstery-texture.jpg';
+import indianCommuter from '../assets/indian-commuter.jpg';
 
 /**
- * Centralized visual asset registry.
- * To replace illustrative photography with actual business, shop, vehicle, or
- * rexine-work photographs, drop your files into src/assets/ and update the imports above.
+ * Centralized visual asset registry featuring Indian two-wheelers and rexine craft visuals.
+ * Replace any file in src/assets/ with verified shop, vehicle, or customer-work photos.
  */
 export const MEDIA = {
   heroMotorcycle,
@@ -21,4 +21,5 @@ export const MEDIA = {
   rexineDetailBench,
   motorcycleRearSeat,
   upholsteryTexture,
+  indianCommuter,
 } as const;

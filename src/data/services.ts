@@ -25,8 +25,8 @@ export const SERVICES: ServiceItem[] = [
       'Direct assistance for buyers and sellers exploring motorcycles and scooters in Jagtial, with clear availability and pricing enquiries.',
     description:
       'Whether you are planning to purchase a dependable daily commuter two-wheeler or looking to sell your existing motorcycle or scooter, we assist you through the enquiry, evaluation, and matching process.',
-    image: MEDIA.twoWheelerShowroom,
-    imageAlt: 'Two-wheelers displayed inside a clean automotive bay (illustrative photography)',
+    image: MEDIA.indianCommuter,
+    imageAlt: 'Classic Indian commuter motorcycle representing everyday two-wheeler sales and purchase enquiries',
     enquiryTopics: [
       'Current two-wheeler availability & pricing enquiries',
       'Assistance when selling your motorcycle or scooter',
@@ -110,8 +110,8 @@ export const VEHICLE_SHOWCASE_SLOTS: VehicleShowcaseSlot[] = [
     statusLabel: 'Enquire for Current Availability',
     description:
       'Editable inventory showcase slot for commuter and street motorcycles. Call or WhatsApp directly to check which motorcycles are currently available for inspection at our Jagtial location.',
-    image: MEDIA.heroMotorcycle,
-    imageAlt: 'Illustrative street motorcycle studio photograph for editable showcase slot',
+    image: MEDIA.twoWheelerShowroom,
+    imageAlt: 'Indian classic roadster motorcycle with sculpted seat parked in bay (illustrative visual)',
     editableFields: [
       { label: 'Model / Variant', placeholder: 'Update with confirmed model' },
       { label: 'Year / Condition', placeholder: 'To be confirmed on enquiry' },

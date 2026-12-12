@@ -74,17 +74,17 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
   };
 
   return (
-    <div className={`border border-white/10 bg-[#121418] ${compact ? 'p-6' : 'p-6 sm:p-8'}`}>
-      <div className="mb-6 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4">
+    <div className={`border border-[#343A40] bg-[#1D2936] ${compact ? 'p-6' : 'p-6 sm:p-8'}`}>
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-2 border-b border-[#343A40] pb-4">
         <div>
-          <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#d9822b]">
+          <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#B69A6A]">
             Direct Enquiry
           </p>
-          <h3 className="mt-1 font-display text-2xl font-bold uppercase tracking-wide text-[#f5f3ee]">
+          <h3 className="mt-1 font-display text-2xl font-semibold uppercase tracking-wide text-[#F2EFE8]">
             Send Your Enquiry via WhatsApp
           </h3>
         </div>
-        <span className="font-mono text-[11px] text-[#9ea4b0]">
+        <span className="font-mono text-[11px] text-[#A5AEB8]">
           Instant WhatsApp handoff
         </span>
       </div>
@@ -94,9 +94,9 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
           <div>
             <label
               htmlFor="contact-name"
-              className="mb-2 block font-mono text-xs uppercase tracking-wider text-[#b8bec9]"
+              className="mb-2 block font-mono text-xs uppercase tracking-wider text-[#C2C7CE]"
             >
-              Your Name <span className="text-[#d9822b]">*</span>
+              Your Name <span className="text-[#B69A6A]">*</span>
             </label>
             <input
               id="contact-name"
@@ -108,14 +108,14 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
                 if (submitAttempted) setErrors((prev) => ({ ...prev, name: undefined }));
               }}
               placeholder="Enter your full name"
-              className={`w-full border bg-[#0b0c0e] px-4 py-3 text-sm text-[#f5f3ee] placeholder:text-[#5b626e] focus:outline-none ${
+              className={`w-full border bg-[#131C25] px-4 py-3 text-sm text-[#F2EFE8] placeholder:text-[#78828E] focus:outline-none ${
                 errors.name
-                  ? 'border-red-500/80 focus:border-red-400'
-                  : 'border-white/15 focus:border-[#d9822b]'
+                  ? 'border-red-400/80 focus:border-red-400'
+                  : 'border-[#343A40] focus:border-[#B69A6A]'
               }`}
             />
             {errors.name && (
-              <p className="mt-1.5 flex items-center gap-1.5 text-xs text-red-400" role="alert">
+              <p className="mt-1.5 flex items-center gap-1.5 text-xs text-red-300" role="alert">
                 <AlertCircle className="h-3.5 w-3.5 shrink-0" />
                 <span>{errors.name}</span>
               </p>
@@ -125,9 +125,9 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
           <div>
             <label
               htmlFor="contact-phone"
-              className="mb-2 block font-mono text-xs uppercase tracking-wider text-[#b8bec9]"
+              className="mb-2 block font-mono text-xs uppercase tracking-wider text-[#C2C7CE]"
             >
-              Phone Number <span className="text-[#d9822b]">*</span>
+              Phone Number <span className="text-[#B69A6A]">*</span>
             </label>
             <input
               id="contact-phone"
@@ -138,15 +138,15 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
                 setPhone(e.target.value);
                 if (submitAttempted) setErrors((prev) => ({ ...prev, phone: undefined }));
               }}
-              placeholder="+91 98XXX XXXXX"
-              className={`w-full border bg-[#0b0c0e] px-4 py-3 text-sm text-[#f5f3ee] placeholder:text-[#5b626e] focus:outline-none ${
+              placeholder="+91 91XXX XXXXX"
+              className={`w-full border bg-[#131C25] px-4 py-3 text-sm text-[#F2EFE8] placeholder:text-[#78828E] focus:outline-none ${
                 errors.phone
-                  ? 'border-red-500/80 focus:border-red-400'
-                  : 'border-white/15 focus:border-[#d9822b]'
+                  ? 'border-red-400/80 focus:border-red-400'
+                  : 'border-[#343A40] focus:border-[#B69A6A]'
               }`}
             />
             {errors.phone && (
-              <p className="mt-1.5 flex items-center gap-1.5 text-xs text-red-400" role="alert">
+              <p className="mt-1.5 flex items-center gap-1.5 text-xs text-red-300" role="alert">
                 <AlertCircle className="h-3.5 w-3.5 shrink-0" />
                 <span>{errors.phone}</span>
               </p>
@@ -157,16 +157,16 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
         <div>
           <label
             htmlFor="contact-service"
-            className="mb-2 block font-mono text-xs uppercase tracking-wider text-[#b8bec9]"
+            className="mb-2 block font-mono text-xs uppercase tracking-wider text-[#C2C7CE]"
           >
-            Service Interested In <span className="text-[#d9822b]">*</span>
+            Service Interested In <span className="text-[#B69A6A]">*</span>
           </label>
           <select
             id="contact-service"
             name="service"
             value={service}
             onChange={(e) => setService(e.target.value)}
-            className="w-full border border-white/15 bg-[#0b0c0e] px-4 py-3 text-sm text-[#f5f3ee] focus:border-[#d9822b] focus:outline-none"
+            className="w-full border border-[#343A40] bg-[#131C25] px-4 py-3 text-sm text-[#F2EFE8] focus:border-[#B69A6A] focus:outline-none"
           >
             {SERVICE_OPTIONS.map((option) => (
               <option key={option} value={option}>
@@ -179,9 +179,9 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
         <div>
           <label
             htmlFor="contact-message"
-            className="mb-2 block font-mono text-xs uppercase tracking-wider text-[#b8bec9]"
+            className="mb-2 block font-mono text-xs uppercase tracking-wider text-[#C2C7CE]"
           >
-            Message / Requirement <span className="text-[#d9822b]">*</span>
+            Message / Requirement <span className="text-[#B69A6A]">*</span>
           </label>
           <textarea
             id="contact-message"
@@ -193,14 +193,14 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
               if (submitAttempted) setErrors((prev) => ({ ...prev, message: undefined }));
             }}
             placeholder="Tell us whether you are looking to buy/sell a two-wheeler, need auto consulting, or want rexine work..."
-            className={`w-full border bg-[#0b0c0e] px-4 py-3 text-sm text-[#f5f3ee] placeholder:text-[#5b626e] focus:outline-none ${
+            className={`w-full border bg-[#131C25] px-4 py-3 text-sm text-[#F2EFE8] placeholder:text-[#78828E] focus:outline-none ${
               errors.message
-                ? 'border-red-500/80 focus:border-red-400'
-                : 'border-white/15 focus:border-[#d9822b]'
+                ? 'border-red-400/80 focus:border-red-400'
+                : 'border-[#343A40] focus:border-[#B69A6A]'
             }`}
           />
           {errors.message && (
-            <p className="mt-1.5 flex items-center gap-1.5 text-xs text-red-400" role="alert">
+            <p className="mt-1.5 flex items-center gap-1.5 text-xs text-red-300" role="alert">
               <AlertCircle className="h-3.5 w-3.5 shrink-0" />
               <span>{errors.message}</span>
             </p>
@@ -210,9 +210,9 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
         {submitAttempted && Object.keys(errors).length > 0 && (
           <div
             role="alert"
-            className="flex items-start gap-2.5 border border-red-500/40 bg-red-500/10 p-3.5 text-xs text-red-300"
+            className="flex items-start gap-2.5 border border-red-400/45 bg-red-950/35 p-3.5 text-xs text-red-200"
           >
-            <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-red-400" />
+            <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-red-300" />
             <span>Please review and complete the highlighted fields before continuing.</span>
           </div>
         )}
@@ -222,15 +222,15 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
             initial={{ opacity: 0, y: 6 }}
             animate={{ opacity: 1, y: 0 }}
             role="status"
-            className="border border-[#25d366]/40 bg-[#122219] p-4 text-xs leading-relaxed text-[#d7f5e3]"
+            className="border border-[#B69A6A]/55 bg-[#17212B] p-4 text-xs leading-relaxed text-[#D0D4D9]"
           >
             <div className="flex items-start gap-2.5">
-              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#25d366]" />
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#B69A6A]" />
               <div className="space-y-2">
-                <p className="font-semibold text-[#f5f3ee]">
+                <p className="font-semibold text-[#F2EFE8]">
                   Enquiry prepared for WhatsApp ({BUSINESS.phoneDisplay}).
                 </p>
-                <p className="text-[#b8d8c5]">
+                <p className="text-[#C2C7CE]">
                   Your message has been formatted and opened in WhatsApp so you can send it
                   directly—nothing is stored on a hidden server. If WhatsApp did not open
                   automatically, use the direct link below:
@@ -239,9 +239,9 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
                   href={submittedUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 border border-[#25d366] bg-[#193325] px-3.5 py-2 font-semibold text-[#f5f3ee] hover:bg-[#204230]"
+                  className="inline-flex items-center gap-2 border border-[#B69A6A] bg-[#1D2936] px-3.5 py-2 font-semibold text-[#F2EFE8] hover:bg-[#233140]"
                 >
-                  <MessageCircle className="h-3.5 w-3.5 text-[#25d366]" />
+                  <MessageCircle className="h-3.5 w-3.5 text-[#B69A6A]" />
                   <span>Open WhatsApp Chat Now</span>
                 </a>
               </div>
@@ -252,7 +252,7 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
         <div className="flex flex-wrap items-center gap-3 pt-1">
           <button
             type="submit"
-            className="inline-flex items-center justify-center gap-2.5 bg-[#d9822b] px-6 py-3.5 text-xs font-bold uppercase tracking-[0.14em] text-[#0b0c0e] transition-colors hover:bg-[#e89b48] focus:outline-none focus:ring-2 focus:ring-[#d9822b]/50"
+            className="inline-flex items-center justify-center gap-2.5 bg-[#B69A6A] px-6 py-3.5 text-xs font-bold uppercase tracking-[0.14em] text-[#17212B] transition-colors hover:bg-[#C8AF82] focus:outline-none focus:ring-2 focus:ring-[#B69A6A]/50"
           >
             <Send className="h-3.5 w-3.5" />
             <span>Continue on WhatsApp</span>
@@ -260,9 +260,9 @@ export function ContactForm({ defaultService = 'Two-Wheeler Sales & Purchase', c
 
           <a
             href={BUSINESS.phoneHref}
-            className="inline-flex items-center justify-center gap-2 border border-white/15 bg-[#181b21] px-5 py-3.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#f5f3ee] transition-colors hover:border-[#d9822b] hover:text-[#d9822b]"
+            className="inline-flex items-center justify-center gap-2 border border-[#343A40] bg-[#17212B] px-5 py-3.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#F2EFE8] transition-colors hover:border-[#B69A6A] hover:text-[#B69A6A]"
           >
-            <Phone className="h-3.5 w-3.5 text-[#d9822b]" />
+            <Phone className="h-3.5 w-3.5 text-[#B69A6A]" />
             <span>Call {BUSINESS.phoneDisplay}</span>
           </a>
         </div>
