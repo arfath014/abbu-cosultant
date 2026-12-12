@@ -5,50 +5,47 @@
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 
-  --color-navy-deep: #111922;
-  --color-navy-primary: #17212B;
-  --color-navy-elevated: #1D2936;
-  --color-navy-hover: #233140;
-  --color-graphite: #343A40;
-  --color-ivory: #F2EFE8;
-  --color-ivory-muted: #C2C7CE;
-  --color-ivory-subtle: #97A0AA;
-  --color-gold: #B69A6A;
-  --color-gold-light: #C8AF82;
+  --color-obsidian: #0b0c0e;
+  --color-graphite: #121418;
+  --color-charcoal: #181b21;
+  --color-steel: #242933;
+  --color-amber-craft: #d9822b;
+  --color-amber-glow: #e89b48;
+  --color-bone: #f5f3ee;
+  --color-ash: #9ea4b0;
 }
 
 @layer base {
   html {
-    background-color: #17212B;
-    color: #F2EFE8;
+    background-color: #0b0c0e;
+    color: #f5f3ee;
     font-family: var(--font-sans);
   }
 
   body {
     overflow-x: hidden;
-    background-color: #17212B;
-    color: #F2EFE8;
+    background-color: #0b0c0e;
   }
 
   ::selection {
-    background-color: rgba(182, 154, 106, 0.3);
-    color: #F2EFE8;
+    background-color: rgba(217, 130, 43, 0.3);
+    color: #f5f3ee;
   }
 }
 
-/* Understated architectural grid & refined champagne-gold stitch divider */
+/* Precision architectural grid and subtle stitched divider utilities */
 .bg-atelier-grid {
   background-image:
-    linear-gradient(to right, rgba(242, 239, 232, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(242, 239, 232, 0.03) 1px, transparent 1px);
-  background-size: 72px 72px;
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
 }
 
 .stitch-line {
   background-image: repeating-linear-gradient(
     to right,
-    rgba(182, 154, 106, 0.45) 0,
-    rgba(182, 154, 106, 0.45) 8px,
+    rgba(217, 130, 43, 0.55) 0,
+    rgba(217, 130, 43, 0.55) 8px,
     transparent 8px,
     transparent 16px
   );
@@ -57,8 +54,8 @@
 
 .font-display-tight {
   font-family: var(--font-display);
-  letter-spacing: -0.015em;
-  line-height: 0.96;
+  letter-spacing: -0.02em;
+  line-height: 0.94;
 }
 
 /* Custom scrollbar */
@@ -66,11 +63,11 @@
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #111922;
+  background: #0b0c0e;
 }
 ::-webkit-scrollbar-thumb {
-  background: #343A40;
+  background: #272c36;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #B69A6A;
+  background: #d9822b;
 }

@@ -35,8 +35,8 @@ export function TwoWheelers() {
         eyebrow="Two-Wheeler Sales & Purchase • Jagtial"
         title="Buy Or Sell A Two-Wheeler With Clear Guidance"
         subtitle="Practical local assistance for buyers and sellers in Jagtial, Telangana. Reach out directly to check current motorcycle and scooter availability, pricing, or selling support."
-        image={MEDIA.indianCommuter}
-        imageAlt="Indian commuter motorcycle parked outdoors representing everyday two-wheeler sales and purchase"
+        image={MEDIA.twoWheelerShowroom}
+        imageAlt="Two-wheelers displayed in dark architectural showroom bay (illustrative visual)"
         showCallButton
         whatsappMessage="Hello Abbu Auto Consultant, I would like to enquire about buying or selling a two-wheeler."
         whatsappLabel="Enquire on WhatsApp"
@@ -47,7 +47,7 @@ export function TwoWheelers() {
       </Hero>
 
       {/* Buying & Selling Assistance Split */}
-      <section className="bg-[#17212B] py-16 lg:py-20">
+      <section className="bg-[#0b0c0e] py-16 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <SectionHeader
             eyebrow="How We Assist"
@@ -57,16 +57,16 @@ export function TwoWheelers() {
 
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             {/* Buying Card */}
-            <div className="flex flex-col justify-between border border-[#343A40] bg-[#1D2936] p-7 sm:p-8">
+            <div className="flex flex-col justify-between border border-white/10 bg-[#121418] p-7 sm:p-8">
               <div>
-                <div className="inline-flex items-center gap-2 border border-[#B69A6A]/45 bg-[#17212B] px-3 py-1 font-mono text-xs uppercase tracking-widest text-[#B69A6A]">
+                <div className="inline-flex items-center gap-2 border border-[#d9822b]/35 bg-[#0b0c0e] px-3 py-1 font-mono text-xs uppercase tracking-widest text-[#d9822b]">
                   <ShoppingBag className="h-3.5 w-3.5" />
                   <span>For Buyers</span>
                 </div>
-                <h3 className="mt-4 font-display text-3xl font-semibold uppercase text-[#F2EFE8]">
+                <h3 className="mt-4 font-display text-3xl font-bold uppercase text-[#f5f3ee]">
                   Looking To Buy A Two-Wheeler?
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#C2C7CE]">
+                <p className="mt-3 text-sm leading-relaxed text-[#9ea4b0]">
                   Share your riding requirement, preferred category (commuter bike or scooter), and
                   budget range. We help you explore available options and discuss pricing transparently.
                 </p>
@@ -78,32 +78,32 @@ export function TwoWheelers() {
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-[#B69A6A] px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-[#17212B] hover:bg-[#C8AF82]"
+                  className="inline-flex items-center gap-2 bg-[#d9822b] px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-[#0b0c0e] hover:bg-[#e89b48]"
                 >
                   <MessageCircle className="h-4 w-4" />
                   <span>Buying Enquiry (WhatsApp)</span>
                 </a>
                 <a
                   href={BUSINESS.phoneHref}
-                  className="inline-flex items-center gap-2 border border-[#343A40] bg-[#17212B] px-4 py-3 text-xs font-semibold uppercase tracking-wider text-[#F2EFE8] hover:border-[#B69A6A]"
+                  className="inline-flex items-center gap-2 border border-white/15 bg-[#181b21] px-4 py-3 text-xs font-semibold uppercase tracking-wider text-[#f5f3ee] hover:border-[#d9822b]"
                 >
-                  <Phone className="h-3.5 w-3.5 text-[#B69A6A]" />
+                  <Phone className="h-3.5 w-3.5 text-[#d9822b]" />
                   <span>Call</span>
                 </a>
               </div>
             </div>
 
             {/* Selling Card */}
-            <div className="flex flex-col justify-between border border-[#343A40] bg-[#1D2936] p-7 sm:p-8">
+            <div className="flex flex-col justify-between border border-white/10 bg-[#121418] p-7 sm:p-8">
               <div>
-                <div className="inline-flex items-center gap-2 border border-[#343A40] bg-[#17212B] px-3 py-1 font-mono text-xs uppercase tracking-widest text-[#F2EFE8]">
-                  <Tag className="h-3.5 w-3.5 text-[#B69A6A]" />
+                <div className="inline-flex items-center gap-2 border border-white/20 bg-[#0b0c0e] px-3 py-1 font-mono text-xs uppercase tracking-widest text-[#f5f3ee]">
+                  <Tag className="h-3.5 w-3.5 text-[#d9822b]" />
                   <span>For Sellers</span>
                 </div>
-                <h3 className="mt-4 font-display text-3xl font-semibold uppercase text-[#F2EFE8]">
+                <h3 className="mt-4 font-display text-3xl font-bold uppercase text-[#f5f3ee]">
                   Planning To Sell Your Two-Wheeler?
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#C2C7CE]">
+                <p className="mt-3 text-sm leading-relaxed text-[#9ea4b0]">
                   Send us your two-wheeler details or visit our shop opposite Balaji Theater, Yawar
                   Road for an in-person discussion on selling assistance and consultation.
                 </p>
@@ -115,16 +115,16 @@ export function TwoWheelers() {
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 border border-[#B69A6A]/50 bg-[#17212B] px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#F2EFE8] hover:border-[#B69A6A]"
+                  className="inline-flex items-center gap-2 border border-[#25d366]/50 bg-[#122019] px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#f5f3ee] hover:border-[#25d366]"
                 >
-                  <MessageCircle className="h-4 w-4 text-[#B69A6A]" />
+                  <MessageCircle className="h-4 w-4 text-[#25d366]" />
                   <span>Selling Enquiry (WhatsApp)</span>
                 </a>
                 <a
                   href={BUSINESS.phoneHref}
-                  className="inline-flex items-center gap-2 border border-[#343A40] bg-[#17212B] px-4 py-3 text-xs font-semibold uppercase tracking-wider text-[#F2EFE8] hover:border-[#B69A6A]"
+                  className="inline-flex items-center gap-2 border border-white/15 bg-[#181b21] px-4 py-3 text-xs font-semibold uppercase tracking-wider text-[#f5f3ee] hover:border-[#d9822b]"
                 >
-                  <Phone className="h-3.5 w-3.5 text-[#B69A6A]" />
+                  <Phone className="h-3.5 w-3.5 text-[#d9822b]" />
                   <span>Call</span>
                 </a>
               </div>
@@ -134,7 +134,7 @@ export function TwoWheelers() {
       </section>
 
       {/* Editable Available Vehicle Showcase Structure */}
-      <section className="border-t border-[#343A40] bg-[#131C25] py-16 lg:py-24">
+      <section className="border-t border-white/10 bg-[#0e1014] py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <SectionHeader
@@ -151,8 +151,8 @@ export function TwoWheelers() {
                   onClick={() => setFilter(cat)}
                   className={`border px-3.5 py-2 font-mono text-xs uppercase tracking-wider transition-colors ${
                     filter === cat
-                      ? 'border-[#B69A6A] bg-[#B69A6A] font-bold text-[#17212B]'
-                      : 'border-[#343A40] bg-[#1D2936] text-[#A5AEB8] hover:border-[#B69A6A]/50 hover:text-[#F2EFE8]'
+                      ? 'border-[#d9822b] bg-[#d9822b] font-bold text-[#0b0c0e]'
+                      : 'border-white/15 bg-[#121418] text-[#9ea4b0] hover:text-[#f5f3ee]'
                   }`}
                 >
                   {cat}
@@ -161,14 +161,13 @@ export function TwoWheelers() {
             </div>
           </div>
 
-          <div className="mt-6 flex items-start gap-3 border border-[#B69A6A]/40 bg-[#1D2936] p-4 text-xs leading-relaxed text-[#D0D4D9]">
-            <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#B69A6A]" />
+          <div className="mt-6 flex items-start gap-3 border border-[#d9822b]/30 bg-[#16130f] p-4 text-xs leading-relaxed text-[#e5cfb6]">
+            <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#d9822b]" />
             <span>
-              <strong className="text-[#F2EFE8]">Availability Notice:</strong> Because two-wheeler
-              availability changes daily at our Jagtial shop, the cards below use illustrative
-              Indian two-wheeler photography and structured enquiry slots rather than unverified
-              stock claims. Call or WhatsApp{' '}
-              <strong className="font-mono text-[#F2EFE8]">{BUSINESS.phoneDisplay}</strong> for
+              <strong>Availability Notice:</strong> Because two-wheeler availability changes daily
+              at our Jagtial shop, the cards below use illustrative photography and structured enquiry
+              slots rather than unverified stock claims. Call or WhatsApp{' '}
+              <strong className="font-mono text-[#f5f3ee]">{BUSINESS.phoneDisplay}</strong> for
               today&apos;s current vehicles and pricing.
             </span>
           </div>
@@ -181,36 +180,36 @@ export function TwoWheelers() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.4, delay: idx * 0.08 }}
-                className="flex flex-col border border-[#343A40] bg-[#1D2936]"
+                className="flex flex-col border border-white/10 bg-[#121418]"
               >
-                <div className="relative aspect-[4/3] overflow-hidden border-b border-[#343A40] bg-[#131C25]">
+                <div className="relative aspect-[4/3] overflow-hidden border-b border-white/10 bg-[#0b0c0e]">
                   <img
                     src={slot.image}
                     alt={slot.imageAlt}
                     loading="lazy"
                     className="h-full w-full object-cover"
                   />
-                  <span className="absolute top-3 left-3 border border-[#343A40] bg-[#17212B]/90 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-[#B69A6A]">
+                  <span className="absolute top-3 left-3 border border-white/15 bg-[#0b0c0e]/90 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-[#d9822b]">
                     {slot.slotCode}
                   </span>
                 </div>
 
                 <div className="flex flex-1 flex-col p-6">
-                  <span className="font-mono text-[11px] uppercase tracking-wider text-[#A5AEB8]">
+                  <span className="font-mono text-[11px] uppercase tracking-wider text-[#9ea4b0]">
                     {slot.statusLabel}
                   </span>
-                  <h3 className="mt-1.5 font-display text-2xl font-semibold uppercase text-[#F2EFE8]">
+                  <h3 className="mt-1.5 font-display text-2xl font-bold uppercase text-[#f5f3ee]">
                     {slot.title}
                   </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#C2C7CE]">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#9ea4b0]">
                     {slot.description}
                   </p>
 
-                  <dl className="mt-5 space-y-2 border-t border-[#343A40] pt-4 text-xs">
+                  <dl className="mt-5 space-y-2 border-t border-white/10 pt-4 text-xs">
                     {slot.editableFields.map((field) => (
                       <div key={field.label} className="flex items-center justify-between gap-2">
-                        <dt className="font-mono uppercase text-[#97A0AA]">{field.label}</dt>
-                        <dd className="text-right text-[#F2EFE8]">{field.placeholder}</dd>
+                        <dt className="font-mono uppercase text-[#6f7682]">{field.label}</dt>
+                        <dd className="text-right text-[#d5dae2]">{field.placeholder}</dd>
                       </div>
                     ))}
                   </dl>
@@ -220,9 +219,9 @@ export function TwoWheelers() {
                       href={buildWhatsAppUrl(slot.whatsappPrompt)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex w-full items-center justify-center gap-2 border border-[#B69A6A]/50 bg-[#17212B] px-4 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#F2EFE8] transition-colors hover:border-[#B69A6A] hover:bg-[#233140]"
+                      className="inline-flex w-full items-center justify-center gap-2 border border-[#25d366]/45 bg-[#122019] px-4 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#f5f3ee] transition-colors hover:border-[#25d366] hover:bg-[#193024]"
                     >
-                      <MessageCircle className="h-4 w-4 text-[#B69A6A]" />
+                      <MessageCircle className="h-4 w-4 text-[#25d366]" />
                       <span>Check Availability on WhatsApp</span>
                       <ArrowUpRight className="h-3.5 w-3.5" />
                     </a>
@@ -235,16 +234,16 @@ export function TwoWheelers() {
       </section>
 
       {/* Vehicle Enquiry Form Section */}
-      <section className="border-t border-[#343A40] bg-[#17212B] py-16 lg:py-24">
+      <section className="border-t border-white/10 bg-[#0b0c0e] py-16 lg:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
           <div className="mb-8 text-center">
-            <span className="font-mono text-xs uppercase tracking-[0.22em] text-[#B69A6A]">
+            <span className="font-mono text-xs uppercase tracking-[0.22em] text-[#d9822b]">
               Vehicle Enquiry
             </span>
-            <h2 className="mt-2 font-display text-4xl font-semibold uppercase text-[#F2EFE8]">
+            <h2 className="mt-2 font-display text-4xl font-bold uppercase text-[#f5f3ee]">
               Ask About A Two-Wheeler
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm text-[#C2C7CE]">
+            <p className="mx-auto mt-3 max-w-xl text-sm text-[#9ea4b0]">
               Share what you are looking to buy or sell, and your message will open directly in
               WhatsApp for a quick reply from {BUSINESS.shortName}.
             </p>

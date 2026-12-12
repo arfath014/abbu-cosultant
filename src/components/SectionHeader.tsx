@@ -22,18 +22,18 @@ export function SectionHeader({
       className={align === 'center' ? 'mx-auto max-w-2xl text-center' : 'max-w-2xl'}
     >
       <div
-        className={`inline-flex items-center gap-2.5 font-mono text-xs uppercase tracking-[0.22em] text-[#B69A6A] ${
+        className={`inline-flex items-center gap-2.5 font-mono text-xs uppercase tracking-[0.22em] text-[#d9822b] ${
           align === 'center' ? 'justify-center' : ''
         }`}
       >
-        <span className="h-[1px] w-6 bg-[#B69A6A]" />
+        <span className="h-[1px] w-6 bg-[#d9822b]" />
         <span>{eyebrow}</span>
       </div>
-      <h2 className="mt-3 font-display text-4xl font-semibold uppercase tracking-tight text-[#F2EFE8] sm:text-5xl">
+      <h2 className="mt-3 font-display text-4xl font-bold uppercase tracking-tight text-[#f5f3ee] sm:text-5xl">
         {title}
       </h2>
       {description && (
-        <p className="mt-4 text-sm leading-relaxed text-[#C2C7CE] sm:text-base">{description}</p>
+        <p className="mt-4 text-sm leading-relaxed text-[#9ea4b0] sm:text-base">{description}</p>
       )}
     </motion.div>
   );

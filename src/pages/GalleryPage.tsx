@@ -12,7 +12,7 @@ export function GalleryPage() {
     <>
       <SeoHead
         title="Gallery | Abbu Rexine Work And Auto Consultant, Jagtial"
-        description="Browse Indian two-wheeler, automotive, and rexine work photography in our interactive gallery. Abbu Rexine Work And Auto Consultant, Jagtial."
+        description="Browse automotive, two-wheeler, and rexine work photography in our interactive gallery. Abbu Rexine Work And Auto Consultant, Jagtial."
         path="/gallery"
       />
 
@@ -20,21 +20,21 @@ export function GalleryPage() {
         compact
         eyebrow="Visual Archive"
         title="Automotive & Rexine Gallery"
-        subtitle="Explore Indian two-wheeler profiles, automotive detailing, and rexine workmanship imagery. Filter by category and click any frame for an interactive lightbox view."
+        subtitle="Explore two-wheeler profiles, automotive detailing, and rexine workmanship imagery. Filter by category and click any frame for an interactive lightbox view."
         image={MEDIA.scooterProfile}
-        imageAlt="Champagne metallic gearless scooter with black stitched rexine seat"
+        imageAlt="Urban scooter studio profile with stitched black rexine seat"
         showCallButton
       >
         <Breadcrumbs items={[{ label: 'Gallery' }]} />
       </Hero>
 
-      <section className="bg-[#17212B] py-16 lg:py-24">
+      <section className="bg-[#0b0c0e] py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border border-[#343A40] bg-[#1D2936] px-5 py-4 text-xs text-[#C2C7CE]">
+          <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border border-white/10 bg-[#121418] px-5 py-4 text-xs text-[#b8bec9]">
             <div className="flex items-center gap-3">
-              <Camera className="h-4 w-4 shrink-0 text-[#B69A6A]" />
+              <Camera className="h-4 w-4 shrink-0 text-[#d9822b]" />
               <span>
-                Visuals below showcase illustrative Indian two-wheeler, automotive, and rexine craft
+                Visuals below showcase illustrative two-wheeler, automotive, and rexine craft
                 photography. Click any frame to inspect it in full detail, or contact us directly
                 for current in-shop work and vehicle availability.
               </span>

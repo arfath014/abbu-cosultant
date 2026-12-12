@@ -24,9 +24,9 @@ const NotFound = lazy(() => import('./pages/NotFound').then((m) => ({ default: m
 
 function RouteFallback() {
   return (
-    <div className="flex min-h-[60vh] items-center justify-center bg-[#17212B]">
-      <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-[#B69A6A]">
-        <span className="h-2 w-2 animate-pulse rounded-full bg-[#B69A6A]" />
+    <div className="flex min-h-[60vh] items-center justify-center bg-[#0b0c0e]">
+      <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-[#d9822b]">
+        <span className="h-2 w-2 animate-pulse rounded-full bg-[#d9822b]" />
         <span>Loading Page...</span>
       </div>
     </div>
@@ -135,9 +135,9 @@ export function App() {
     <BrowserRouter>
       <ScrollHandler />
       <ScrollProgress />
-      <div className="flex min-h-screen flex-col bg-[#17212B] text-[#F2EFE8]">
+      <div className="flex min-h-screen flex-col bg-[#0b0c0e] text-[#f5f3ee]">
         <Navbar />
-        <main className="relative z-10 flex-1">
+        <main className="flex-1">
           <AnimatedRoutes />
         </main>
         <Footer />

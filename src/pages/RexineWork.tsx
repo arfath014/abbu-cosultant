@@ -40,7 +40,7 @@ export function RexineWork() {
       </Hero>
 
       {/* Introduction to Rexine Services */}
-      <section className="bg-[#17212B] py-16 lg:py-24">
+      <section className="bg-[#0b0c0e] py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-6">
@@ -49,13 +49,13 @@ export function RexineWork() {
                 title="Tidy Stitching, Everyday Durability"
                 description="Rexine work requires attention to contour, tension, and seam alignment so the finished seat looks sharp and handles daily riding comfortably."
               />
-              <p className="mt-4 text-sm leading-relaxed text-[#C2C7CE] sm:text-base">
+              <p className="mt-4 text-sm leading-relaxed text-[#9ea4b0] sm:text-base">
                 Visit our shop opposite Balaji Theater on Yawar Road to view available rexine
                 textures, discuss your two-wheeler seat or rexine work requirement in person, and
                 get direct pricing guidance.
               </p>
 
-              <ul className="mt-6 space-y-3 text-sm text-[#D0D4D9]">
+              <ul className="mt-6 space-y-3 text-sm text-[#c6ccd6]">
                 {[
                   'Clean seam lines and neat edge finishing',
                   'In-shop material selection and fitment consultation',
@@ -63,7 +63,7 @@ export function RexineWork() {
                   'Direct pricing and turnaround discussion at the shop',
                 ].map((point) => (
                   <li key={point} className="flex items-start gap-2.5">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#B69A6A]" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#d9822b]" />
                     <span>{point}</span>
                   </li>
                 ))}
@@ -72,7 +72,7 @@ export function RexineWork() {
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
                   href={BUSINESS.phoneHref}
-                  className="inline-flex items-center gap-2 bg-[#B69A6A] px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-[#17212B] hover:bg-[#C8AF82]"
+                  className="inline-flex items-center gap-2 bg-[#d9822b] px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-[#0b0c0e] hover:bg-[#e89b48]"
                 >
                   <Phone className="h-3.5 w-3.5" />
                   <span>Call {BUSINESS.phoneDisplay}</span>
@@ -83,23 +83,23 @@ export function RexineWork() {
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 border border-[#B69A6A]/50 bg-[#1D2936] px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#F2EFE8] hover:border-[#B69A6A]"
+                  className="inline-flex items-center gap-2 border border-[#25d366]/45 bg-[#122019] px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#f5f3ee] hover:border-[#25d366]"
                 >
-                  <MessageCircle className="h-4 w-4 text-[#B69A6A]" />
+                  <MessageCircle className="h-4 w-4 text-[#25d366]" />
                   <span>WhatsApp Enquiry</span>
                 </a>
               </div>
             </div>
 
             <div className="lg:col-span-6">
-              <div className="border border-[#343A40] bg-[#1D2936] p-2">
+              <div className="border border-white/10 bg-[#121418] p-2">
                 <img
                   src={MEDIA.upholsteryTexture}
-                  alt="Matte charcoal and saddle-brown automotive rexine rolls and double-stitched seam"
+                  alt="Matte charcoal and saddle-brown automotive rexine rolls and double-stitched seam (illustrative visual)"
                   loading="lazy"
                   className="aspect-[4/3] w-full object-cover"
                 />
-                <div className="px-3 py-2.5 font-mono text-[11px] uppercase tracking-wider text-[#A5AEB8]">
+                <div className="px-3 py-2.5 font-mono text-[11px] uppercase tracking-wider text-[#9ea4b0]">
                   Illustrative rexine material &amp; seam detail — ready for shop photo swap
                 </div>
               </div>
@@ -109,7 +109,7 @@ export function RexineWork() {
       </section>
 
       {/* Work Showcase Gallery */}
-      <section className="border-t border-[#343A40] bg-[#131C25] py-16 lg:py-24">
+      <section className="border-t border-white/10 bg-[#0e1014] py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="mb-10">
             <SectionHeader
@@ -123,31 +123,31 @@ export function RexineWork() {
       </section>
 
       {/* Before & After Comparison Slot (Honest Editable Structure) */}
-      <section className="border-t border-[#343A40] bg-[#17212B] py-16 lg:py-24">
+      <section className="border-t border-white/10 bg-[#0b0c0e] py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <div className="grid gap-10 border border-[#343A40] bg-[#1D2936] p-6 sm:p-10 lg:grid-cols-12 lg:items-center">
+          <div className="grid gap-10 border border-white/10 bg-[#121418] p-6 sm:p-10 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-5">
-              <div className="inline-flex items-center gap-2 border border-[#B69A6A]/45 bg-[#17212B] px-3 py-1 font-mono text-[11px] uppercase tracking-widest text-[#B69A6A]">
+              <div className="inline-flex items-center gap-2 border border-[#d9822b]/35 bg-[#0b0c0e] px-3 py-1 font-mono text-[11px] uppercase tracking-widest text-[#d9822b]">
                 <Edit3 className="h-3.5 w-3.5" />
                 <span>Before &amp; After Slot</span>
               </div>
-              <h2 className="mt-4 font-display text-3xl font-semibold uppercase text-[#F2EFE8] sm:text-4xl">
+              <h2 className="mt-4 font-display text-3xl font-bold uppercase text-[#f5f3ee] sm:text-4xl">
                 Before &amp; After Work Comparison
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-[#C2C7CE]">
+              <p className="mt-3 text-sm leading-relaxed text-[#9ea4b0]">
                 When actual before-and-after photographs from the Jagtial workshop are supplied,
                 this interactive comparison block lets customers toggle directly between original
                 condition and finished rexine work.
               </p>
 
-              <div className="mt-6 inline-flex border border-[#343A40] bg-[#131C25] p-1">
+              <div className="mt-6 inline-flex border border-white/15 bg-[#0b0c0e] p-1">
                 <button
                   type="button"
                   onClick={() => setComparisonView('before')}
                   className={`px-4 py-2 font-mono text-xs uppercase tracking-wider transition-colors ${
                     comparisonView === 'before'
-                      ? 'bg-[#B69A6A] font-bold text-[#17212B]'
-                      : 'text-[#A5AEB8] hover:text-[#F2EFE8]'
+                      ? 'bg-[#d9822b] font-bold text-[#0b0c0e]'
+                      : 'text-[#9ea4b0] hover:text-[#f5f3ee]'
                   }`}
                 >
                   Before (Slot)
@@ -157,8 +157,8 @@ export function RexineWork() {
                   onClick={() => setComparisonView('after')}
                   className={`px-4 py-2 font-mono text-xs uppercase tracking-wider transition-colors ${
                     comparisonView === 'after'
-                      ? 'bg-[#B69A6A] font-bold text-[#17212B]'
-                      : 'text-[#A5AEB8] hover:text-[#F2EFE8]'
+                      ? 'bg-[#d9822b] font-bold text-[#0b0c0e]'
+                      : 'text-[#9ea4b0] hover:text-[#f5f3ee]'
                   }`}
                 >
                   After (Finish)
@@ -168,24 +168,24 @@ export function RexineWork() {
 
             <div className="lg:col-span-7">
               {comparisonView === 'before' ? (
-                <div className="flex aspect-[16/10] flex-col items-center justify-center border border-dashed border-[#343A40] bg-[#131C25] p-8 text-center">
-                  <Layers className="h-10 w-10 text-[#B69A6A]/75" />
-                  <h3 className="mt-4 font-display text-2xl font-semibold uppercase text-[#F2EFE8]">
+                <div className="flex aspect-[16/10] flex-col items-center justify-center border border-dashed border-white/20 bg-[#0b0c0e] p-8 text-center">
+                  <Layers className="h-10 w-10 text-[#d9822b]/70" />
+                  <h3 className="mt-4 font-display text-2xl font-bold uppercase text-[#f5f3ee]">
                     Awaiting Supplied &ldquo;Before&rdquo; Photograph
                   </h3>
-                  <p className="mt-2 max-w-md text-xs leading-relaxed text-[#A5AEB8]">
+                  <p className="mt-2 max-w-md text-xs leading-relaxed text-[#9ea4b0]">
                     This slot is intentionally kept honest until an authentic pre-work photograph
                     is provided by Abbu Rexine Work And Auto Consultant.
                   </p>
                 </div>
               ) : (
-                <div className="relative aspect-[16/10] overflow-hidden border border-[#343A40] bg-[#131C25]">
+                <div className="relative aspect-[16/10] overflow-hidden border border-white/10 bg-[#0b0c0e]">
                   <img
                     src={MEDIA.rexineDetailBench}
                     alt="Illustrative finished rexine seat covers on workbench"
                     className="h-full w-full object-cover"
                   />
-                  <div className="absolute bottom-3 left-3 border border-[#343A40] bg-[#131C25]/92 px-3 py-1.5 font-mono text-[11px] text-[#B69A6A]">
+                  <div className="absolute bottom-3 left-3 border border-white/15 bg-[#0b0c0e]/90 px-3 py-1.5 font-mono text-[11px] text-[#d9822b]">
                     Illustrative Finished Preview — Replace with Verified After Photo
                   </div>
                 </div>
@@ -196,16 +196,16 @@ export function RexineWork() {
       </section>
 
       {/* Rexine Service Enquiry */}
-      <section className="border-t border-[#343A40] bg-[#131C25] py-16 lg:py-24">
+      <section className="border-t border-white/10 bg-[#0e1014] py-16 lg:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
           <div className="mb-8 text-center">
-            <span className="font-mono text-xs uppercase tracking-[0.22em] text-[#B69A6A]">
+            <span className="font-mono text-xs uppercase tracking-[0.22em] text-[#d9822b]">
               Service Enquiry
             </span>
-            <h2 className="mt-2 font-display text-4xl font-semibold uppercase text-[#F2EFE8]">
+            <h2 className="mt-2 font-display text-4xl font-bold uppercase text-[#f5f3ee]">
               Enquire About Rexine Work
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm text-[#C2C7CE]">
+            <p className="mx-auto mt-3 max-w-xl text-sm text-[#9ea4b0]">
               Send your vehicle type or rexine work question directly via WhatsApp, or call{' '}
               {BUSINESS.phoneDisplay} during working hours.
             </p>
